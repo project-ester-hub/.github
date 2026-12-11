@@ -171,7 +171,7 @@ ESTER is developed by an interdisciplinary research team based at Kiel Universit
 |:---|:---|:---|
 | **Martin Hinz** | Principal Investigator | [martin.hinz@ufg.uni-kiel.de](mailto:martin.hinz@ufg.uni-kiel.de) |
 | **Sophie C. Schmidt** | Postdoctoral Researcher · Archaeology | [s.c.schmidt@ufg.uni-kiel.de](mailto:s.c.schmidt@ufg.uni-kiel.de) |
-| **Jun Sun** | Postdoctoral Researcher · Modelling | Contact details to follow |
+| **Jun Sun** | Postdoctoral Researcher · Modelling | [sun@ufg.uni-kiel.de](mailto:sun@ufg.uni-kiel.de) |
 | **Caroline Bach** | Doctoral Researcher · Archaeology | [cbach@ufg.uni-kiel.de](mailto:cbach@ufg.uni-kiel.de) |
 
 **Scientific collaboration and general inquiries**
